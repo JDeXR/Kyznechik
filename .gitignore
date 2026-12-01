@@ -1,0 +1,4 @@
+# Quartus build output and simulation work directories excluded by request
+/Kyznechik/q/
+/Kyznechik/q_top/
+/Kyznechik/run_sim/work/
